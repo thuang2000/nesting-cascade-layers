@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="A flight booking card demonstrating native CSS nesting, component scoping, and cascade layers."
+  >
+  <title>Nesting & Cascade Layers</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Global Header -->
+  <header class="global-header">
+    <h1 class="global-title">Global Style Base</h1>
+    <p>This button uses global base styles:</p>
+    <button class="btn">Global Action Button</button>
+  </header>
+
+  <hr class="divider">
+
+  <!-- Isolated Component Section -->
+  <main class="component-sandbox">
+
+    <!-- Flight Booking Component Card -->
+    <article class="booking-card">
+      <header class="booking-card__header">
+        <h2 class="booking-card__title">Flight Overview</h2>
+        <span class="booking-card__badge">Confirmed</span>
+      </header>
+
+      <div class="booking-card__route">
+
+        <div class="route-node">
+          <span class="route-node__code">SEA</span>
+          <span class="route-node__time">10:15 AM</span>
+        </div>
+
+        <div class="route-connector">
+          <span class="connector-line"></span>
+          <span class="connector-duration">4h 20m (Direct)</span>
+        </div>
+
+        <div class="route-node">
+          <span class="route-node__code">LAX</span>
+          <span class="route-node__time">02:35 PM</span>
+        </div>
+
+      </div>
+
+      <footer class="booking-card__footer">
+        <button class="btn">Manage Booking</button>
+      </footer>
+    </article>
+
+  </main>
+
+</body>
+</html>
